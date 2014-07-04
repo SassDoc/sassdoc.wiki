@@ -1,6 +1,6 @@
 ## Name
 
-Name of the documented function/mixin is self parsed, hence `@name` doesn't exist.
+Name of the documented item is self parsed, hence `@name` doesn't exist.
 
 ## Description
 
