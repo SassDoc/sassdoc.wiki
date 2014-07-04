@@ -4,10 +4,11 @@ Name of the documented item is self parsed, hence `@name` doesn't exist.
 
 ## Description
 
-Describes the documented function/mixin. Parsed as markdown.
+Describes the documented item.
 
 **Notes:**
 
+* Parsed as markdown.
 * For functions and mixins, any line which is not a valid token or a separator line is considered part of the description. 
 * For variables, see `@var`.
 
