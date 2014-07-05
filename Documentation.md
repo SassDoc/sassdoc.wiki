@@ -6,36 +6,36 @@ Name of the documented item is self parsed, hence `@name` doesn't exist.
 
 Describes the documented item.
 
-**Notes:**
-
-* Parsed as markdown.
-* For functions and mixins, any line which is not a valid token or a separator line is considered part of the description. 
-* For variables, see `@var`.
-
-## @access
-
-**Allowed on:** functions, mixins, variables.
-
-Defines the access of the documented item. 
-
 ```scss
-// @access private
-// @access public
-// @access protected
+/**
+ * Here is the description
+ * On several lines if you will
 ```
 
 **Notes:**
 
-* None is considered `public` for functions and mixins, `private` for variables.
+* Parsed as markdown.
+* Comes on top of a comment, before any annotation. 
+
+## @access
+
+Defines the access of the documented item. 
+
+```scss
+ * @access private
+ * @access public
+```
+
+**Notes:**
+
+* None is considered `public`.
 
 ## @alias
 
-**Allowed on:** functions, mixins.
-
-Defines if the documented item is an alias of another function.
+Defines if the documented item is an alias of another item.
 
 ```scss
-// @alias other-function
+ * @alias other-item
 ```
 
 **Notes:**
@@ -44,23 +44,27 @@ Defines if the documented item is an alias of another function.
 
 ## @author
 
-**Allowed on:** functions, mixins.
-
 Describes the author of the documented item.
 
 ```scss
-// @author Author's name
+ * @author Author's name
 ```
 
-## @deprecated
+## @datatype
 
-**Allowed on:** functions, mixins, variables.
+Describes the type of a variable.
+
+**Notes:**
+
+* Has no effect on functions and mixins
+
+## @deprecated
 
 Defines if the documented documented item is deprecated.
 
 ```scss
-// @deprecated
-// @deprecated Deprecation related message
+ * @deprecated
+ * @deprecated Deprecation related message
 ```
 
 **Notes:**
@@ -70,12 +74,10 @@ Defines if the documented documented item is deprecated.
 
 ## @ignore
 
-**Allowed on:** functions, mixins.
-
 Defines a line which won't be documented. 
 
 ```scss
-// @ignore Message
+ * @ignore Message
 ```
 
 **Notes:**
@@ -84,13 +86,11 @@ Defines a line which won't be documented.
 
 ## @link
 
-**Allowed on:** functions, mixins, variables.
-
 Describes a link. 
 
 ```scss
-// @link http://some.url
-// @link http://some.url Optional caption
+ * @link http://some.url
+ * @link http://some.url Optional caption
 ```
 
 **Notes:**
@@ -100,32 +100,26 @@ Describes a link.
 
 ## @param (synonyms: @arg, @argument)
 
-**Allowed on:** functions, mixins.
-
 Describes a parameter of the documented item.
 
 ```scss
-// @param {type | othertype} $name
-// @param {type} $name - description
-// @param {type} $name (default value) - description of the parameter
+ * @param {type | othertype} $name
+ * @param {type} $name - description
+ * @param {type} $name (default value) - description of the parameter
 ```
 
 **Notes:**
 
-* Type should be any of: `arglist`, `bool`, `color`, `list`, `map`, `null`, `number`, `spritemap` (for Compass sprites), `string` or `*` when any type is allowed. 
-* Type is case insensitive.
 * Default value is optional.
 * Description is optional.
 * Description is parsed as markdown.
 
 ## @requires
 
-**Allowed on:** functions, mixins.
-
 Defines if the documented item requires any other item. 
 
 ```scss
-// @requires other-function
+ * @requires other-function
 ```
 
 **Notes:**
@@ -135,44 +129,36 @@ Defines if the documented item requires any other item.
 
 ## @returns (synonym: @return)
 
-**Allowed on:** functions.
-
 Describes the return statement of the documented item.
 
 ```scss
-// @returns {type | othertype}
-// @returns {type} Description of the return statement
+ * @returns {type | othertype}
+ * @returns {type} Description of the return statement
 ```
 
 **Notes:**
 
-* Type should be any of: `arglist`, `bool`, `color`, `list`, `map`, `null`, `number`, `spritemap` (for Compass sprites), `string` or `*` when any type is allowed. 
-* Type is case insensitive.
 * Description is optional.
 * Description is parsed as markdown.
 
 ## @since
 
-**Allowed on:** functions, mixins, variables.
-
 Describes the version at which the documented item has been implemented.
 
 ```scss
-// @since 4.2
+ * @since version 4.2 (alpha release)
 ```
 
 **Notes:**
 
 * Description is parsed as markdown.
 
-## @throws (synonym: @exception)
-
-**Allowed on:** functions, mixins.
+## @throws (synonym: @throw, @exception)
 
 Describes the error thrown by the documented item. 
 
 ```scss
-// @throws Error related message
+ * @throws Error related message
 ```
 
 **Notes:**
@@ -182,30 +168,13 @@ Describes the error thrown by the documented item.
 
 ## @todo
 
-**Allowed on:** functions, mixins, variables.
-
 Defines any task to do regarding the documented item.
 
 ```scss
-// @todo Task to be done
+ * @todo Task to be done
 ```
 
 **Notes:**
 
 * Description is parsed as markdown.
 * Multiple `@todo` allowed on the same item.
-
-## @var
-
-**Allowed on:** variables.
-
-Describes a variable.
-
-```scss
-// @var {Bool} - Defines whether the library should support legacy browsers (e.g. IE8).
-$legacy-support: true !global;
-```
-
-**Notes:**
-
-* Has nothing to do with function/mixin. 
