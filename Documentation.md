@@ -64,7 +64,7 @@ Describes the type of a variable.
 
 ## @deprecated
 
-Defines if the documented documented item is deprecated.
+Defines if the documented item is deprecated.
 
 ```scss
  * @deprecated
@@ -75,6 +75,20 @@ Defines if the documented documented item is deprecated.
 
 * Message is optional.
 * Message is parsed as markdown.
+
+## @example
+
+Describes a use case for the documented item.
+
+```scss
+* @example
+* 4 + 2 = 6
+* 4 x 2 = 8
+```
+
+**Notes:**
+
+* Multiple `@example` allowed on the same item.
 
 ## @ignore
 
