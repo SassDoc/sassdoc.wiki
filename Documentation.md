@@ -54,6 +54,10 @@ Describes the author of the documented item.
 
 Describes the type of a variable.
 
+```scss
+ * @datatype Bool
+```
+
 **Notes:**
 
 * Has no effect on functions and mixins
