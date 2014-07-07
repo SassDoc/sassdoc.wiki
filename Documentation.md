@@ -210,10 +210,6 @@ Describes the version at which the documented item has been implemented.
  */
 ```
 
-**Notes:**
-
-* Description is parsed as markdown.
-
 ## @throws (synonym: @throw, @exception)
 
 Describes the error thrown by the documented item. 
