@@ -10,6 +10,7 @@ Describes the documented item.
 /**
  * Here is the description
  * On several lines if you will
+ */
 ```
 
 **Notes:**
@@ -22,8 +23,10 @@ Describes the documented item.
 Defines the access of the documented item. 
 
 ```scss
+/**
  * @access private
  * @access public
+ */
 ```
 
 **Notes:**
@@ -35,7 +38,9 @@ Defines the access of the documented item.
 Defines if the documented item is an alias of another item.
 
 ```scss
+/**
  * @alias other-item
+ */
 ```
 
 **Notes:**
@@ -47,7 +52,9 @@ Defines if the documented item is an alias of another item.
 Describes the author of the documented item.
 
 ```scss
+/**
  * @author Author's name
+ */
 ```
 
 ## @datatype
@@ -55,7 +62,15 @@ Describes the author of the documented item.
 Describes the type of a variable.
 
 ```scss
+/**
  * @datatype Bool
+ */
+```
+
+```scss
+/**
+ * @datatype Bool | String
+ */
 ```
 
 **Notes:**
@@ -67,8 +82,15 @@ Describes the type of a variable.
 Defines if the documented item is deprecated.
 
 ```scss
+/**
  * @deprecated
+ */
+```
+
+```scss
+/**
  * @deprecated Deprecation related message
+ */
 ```
 
 **Notes:**
@@ -81,9 +103,11 @@ Defines if the documented item is deprecated.
 Describes a use case for the documented item.
 
 ```scss
-* @example
-* 4 + 2 = 6
-* 4 x 2 = 8
+/**
+ * @example
+ * 4 + 2 = 6
+ * 4 x 2 = 8
+ */
 ```
 
 **Notes:**
@@ -95,7 +119,9 @@ Describes a use case for the documented item.
 Defines a line which won't be documented. 
 
 ```scss
+/**
  * @ignore Message
+ */
 ```
 
 **Notes:**
@@ -107,8 +133,10 @@ Defines a line which won't be documented.
 Describes a link. 
 
 ```scss
+/**
  * @link http://some.url
  * @link http://some.url Optional caption
+ */
 ```
 
 **Notes:**
@@ -121,9 +149,11 @@ Describes a link.
 Describes a parameter of the documented item.
 
 ```scss
+/**
  * @param {type | othertype} $name
  * @param {type} $name - description
  * @param {type} $name (default value) - description of the parameter
+ */
 ```
 
 **Notes:**
@@ -137,8 +167,10 @@ Describes a parameter of the documented item.
 Defines if the documented item requires any other item. 
 
 ```scss
+/**
  * @requires other-item
  * @requires {type} whatever
+ */
 ```
 
 **Notes:**
@@ -152,8 +184,15 @@ Defines if the documented item requires any other item.
 Describes the return statement of the documented item.
 
 ```scss
+/**
  * @returns {type | othertype}
+ */
+```
+
+```scss
+/**
  * @returns {type} Description of the return statement
+ */
 ```
 
 **Notes:**
@@ -166,7 +205,9 @@ Describes the return statement of the documented item.
 Describes the version at which the documented item has been implemented.
 
 ```scss
+/**
  * @since version 4.2 (alpha release)
+ */
 ```
 
 **Notes:**
@@ -178,7 +219,9 @@ Describes the version at which the documented item has been implemented.
 Describes the error thrown by the documented item. 
 
 ```scss
+/**
  * @throws Error related message
+ */
 ```
 
 **Notes:**
@@ -191,7 +234,9 @@ Describes the error thrown by the documented item.
 Defines any task to do regarding the documented item.
 
 ```scss
+/**
  * @todo Task to be done
+ */
 ```
 
 **Notes:**
