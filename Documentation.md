@@ -137,11 +137,13 @@ Describes a parameter of the documented item.
 Defines if the documented item requires any other item. 
 
 ```scss
- * @requires other-function
+ * @requires other-item
+ * @requires {type} whatever
 ```
 
 **Notes:**
 
+* Default type is `function`. If the documented item requires anything else than a function, add `{type}` before the name, where type is either `function`, `mixin` or `variable`.
 * The other item will automatically have a key named `usedBy` containing the name of function requiring it.
 * Multiple `@requires` allowed on the same item.
 
