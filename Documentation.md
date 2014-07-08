@@ -113,6 +113,7 @@ Describes a use case for the documented item.
 **Notes:**
 
 * Multiple `@example` allowed on the same item.
+* Lines cannot start with `@`.
 
 ## @ignore
 
