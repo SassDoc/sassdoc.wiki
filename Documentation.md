@@ -121,12 +121,16 @@ Defines if the documented item is deprecated.
 
 ## @example
 
-Describes a use case for the documented item.
+Describes a use case for the documented item, with a given language if specified.
 
 **Example:**
 
 ```scss
 /**
+ * @example
+ * 4 + 2 = 8
+ * 4 / 2 = 2
+ *
  * @example scss
  * clamp(42, $min: 13, $max: 37)
  * // 37
