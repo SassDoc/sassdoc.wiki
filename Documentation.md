@@ -67,7 +67,7 @@ Describes the author of the documented item.
 
 **Notes:**
 
-* Multiple `@example` allowed on the same item.
+* Multiple `@author` allowed on the same item.
 
 ## @type
 
