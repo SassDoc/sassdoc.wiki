@@ -29,6 +29,9 @@ Defines the access of the documented item.
 ```scss
 /**
  * @access private
+ */
+
+/**
  * @access public
  */
 ```
