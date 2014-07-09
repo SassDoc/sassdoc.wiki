@@ -127,9 +127,9 @@ Describes a use case for the documented item.
 
 ```scss
 /**
- * @example
- * 4 + 2 = 6
- * 4 x 2 = 8
+ * @example scss
+ * clamp(42, $min: 13, $max: 37)
+ * // 37
  */
 ```
 
@@ -137,6 +137,8 @@ Describes a use case for the documented item.
 
 * Multiple `@example` allowed on the same item.
 * Lines cannot start with `@`.
+* Value on the same line as `@example` is the language for syntax highlighting.
+* Currently supported languages: `css`, `scss`, `markup`, `javascript`. New languages on demand.
 
 ## @ignore
 
