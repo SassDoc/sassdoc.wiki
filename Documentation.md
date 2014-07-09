@@ -35,6 +35,7 @@ Defines the access of the documented item.
 
 **Notes:**
 
+* Either `public` or `private`.
 * None is considered `public`.
 
 ## @alias
