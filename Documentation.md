@@ -6,6 +6,8 @@ Name of the documented item is self parsed, hence `@name` doesn't exist.
 
 Describes the documented item.
 
+**Example:**
+
 ```scss
 /**
  * Here is the description
@@ -22,6 +24,8 @@ Describes the documented item.
 
 Defines the access of the documented item. 
 
+**Example:**
+
 ```scss
 /**
  * @access private
@@ -37,6 +41,8 @@ Defines the access of the documented item.
 
 Defines if the documented item is an alias of another item.
 
+**Example:**
+
 ```scss
 /**
  * @alias other-item
@@ -51,35 +57,42 @@ Defines if the documented item is an alias of another item.
 
 Describes the author of the documented item.
 
+**Example:**
+
 ```scss
 /**
  * @author Author's name
  */
 ```
 
-## @datatype
+## @type
 
 Describes the type of a variable.
 
+**Example:**
+
 ```scss
 /**
- * @datatype Bool
+ * @type Bool
  */
 ```
 
 ```scss
 /**
- * @datatype Bool | String
+ * @type Bool | String
  */
 ```
 
 **Notes:**
 
-* Has no effect on functions and mixins
+* Has no effect on functions and mixins.
+* Multiple types are separated with pipes (`|`).
 
 ## @deprecated
 
 Defines if the documented item is deprecated.
+
+**Example:**
 
 ```scss
 /**
@@ -102,6 +115,8 @@ Defines if the documented item is deprecated.
 
 Describes a use case for the documented item.
 
+**Example:**
+
 ```scss
 /**
  * @example
@@ -119,6 +134,8 @@ Describes a use case for the documented item.
 
 Defines a line which won't be documented. 
 
+**Example:**
+
 ```scss
 /**
  * @ignore Message
@@ -132,6 +149,8 @@ Defines a line which won't be documented.
 ## @link
 
 Describes a link. 
+
+**Example:**
 
 ```scss
 /**
@@ -148,6 +167,8 @@ Describes a link.
 ## @param (synonyms: @arg, @argument)
 
 Describes a parameter of the documented item.
+
+**Example:**
 
 ```scss
 /**
@@ -167,6 +188,8 @@ Describes a parameter of the documented item.
 
 Defines if the documented item requires any other item. 
 
+**Example:**
+
 ```scss
 /**
  * @requires other-item
@@ -183,6 +206,8 @@ Defines if the documented item requires any other item.
 ## @returns (synonym: @return)
 
 Describes the return statement of the documented item.
+
+**Example:**
 
 ```scss
 /**
@@ -205,6 +230,8 @@ Describes the return statement of the documented item.
 
 Describes the version at which the documented item has been implemented.
 
+**Example:**
+
 ```scss
 /**
  * @since version 4.2 (alpha release)
@@ -214,6 +241,8 @@ Describes the version at which the documented item has been implemented.
 ## @throws (synonym: @throw, @exception)
 
 Describes the error thrown by the documented item. 
+
+**Example:**
 
 ```scss
 /**
@@ -229,6 +258,8 @@ Describes the error thrown by the documented item.
 ## @todo
 
 Defines any task to do regarding the documented item.
+
+**Example:**
 
 ```scss
 /**
