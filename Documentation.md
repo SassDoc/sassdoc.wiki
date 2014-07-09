@@ -65,6 +65,10 @@ Describes the author of the documented item.
  */
 ```
 
+**Notes:**
+
+* Multiple `@example` allowed on the same item.
+
 ## @type
 
 Describes the type of a variable.
