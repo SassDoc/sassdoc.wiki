@@ -140,7 +140,7 @@ Describes a use case for the documented item, with a given language if specified
 **Notes:**
 
 * Multiple `@example` allowed on the same item.
-* Lines cannot start with `@`.
+* Lines starting with '@' need to be indented to work correctly.
 * Value on the same line as `@example` is the language for syntax highlighting.
 * Currently supported languages: `css`, `scss`, `markup`, `javascript`. New languages on demand.
 
