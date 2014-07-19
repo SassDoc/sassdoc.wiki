@@ -3,5 +3,4 @@
 * [Documenting Your Items](Documenting-Your-Items)
 * [Customising the View](Customising-the-View)
 * [Using Your Own Theme](Using-Your-Own-Theme)
-* [Create a Theme](Create-a-Theme)
 * [Frequently Asked Questions](Frequently-Asked-Questions)
