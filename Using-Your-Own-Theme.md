@@ -30,7 +30,7 @@ You can find more informations on the Promises/A+ specification
 The [Themeleon](https://github.com/themeleon/themeleon) theming
 framework is compatible with this interface, and allows you to write
 themes without bothering with "low-level" considerations, like promises
-handling, raw `fs` calls, makeing sure the destination directory exists,
+handling, raw `fs` calls, making sure the destination directory exists,
 etc.
 
 Building the Theme
