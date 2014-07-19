@@ -1,19 +1,9 @@
-## Getting started
+## [Getting started](https://github.com/SassDoc/sassdoc/wiki/Getting-started).
 
-See [wiki](https://github.com/SassDoc/sassdoc/wiki/Getting-started).
+## [Documenting your items](https://github.com/SassDoc/sassdoc/wiki/Documenting-your-items).
 
-## Documenting your items
+## [Customising the view](https://github.com/SassDoc/sassdoc/wiki/Customizing-the-view).
 
-See [wiki](https://github.com/SassDoc/sassdoc/wiki/Documenting-your-items).
+## [Using your own theme](https://github.com/SassDoc/sassdoc/wiki/Using-your-own-theme).
 
-## Customizing the view
-
-See [wiki](https://github.com/SassDoc/sassdoc/wiki/Customizing-the-view).
-
-## Using your own theme
-
-See [wiki](https://github.com/SassDoc/sassdoc/wiki/Using-your-own-theme).
-
-## Frequently Asked Questions
-
-See [wiki](https://github.com/SassDoc/sassdoc/wiki/Frequently-Asked-Questions).
+## [Frequently Asked Questions](https://github.com/SassDoc/sassdoc/wiki/Frequently-Asked-Questions).
