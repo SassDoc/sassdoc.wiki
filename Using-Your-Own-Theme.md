@@ -122,10 +122,9 @@ better than me.&nbsp;:blush:
 Packaging to the World
 ----------------------
 
-Now your awesome theme is ready, you probably want to make it available
-to everybody with the matter of a `"theme": "your-theme"` in their
-configuration file. *(I think this is not English, please help me
-formulate this sentence!)*.
+Now that your awesome theme is ready, you probably want to make it available
+to everybody as a `"theme": "your-theme"` line in their
+configuration file.
 
 To do this, create a `package.json` in your theme's directory (the one
 containing the `index.js`). Give it a name (prefixed with
