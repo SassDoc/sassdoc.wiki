@@ -117,7 +117,7 @@ be called, copying the `assets` folder in the destination directory, and
 rendering your view in `index.html`.
 
 The views are passed a couple of variables Hugo could document way
-better than me. :blush:
+better than me.&nbsp;:blush:
 
 Packaging to the World
 ----------------------
