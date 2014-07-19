@@ -1,3 +1,5 @@
+Here is how you should be documenting your items.
+
 ## Name
 
 Name of the documented item is self parsed, hence `@name` doesn't exist.
