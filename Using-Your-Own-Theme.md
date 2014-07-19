@@ -156,8 +156,8 @@ Bonus
 If you use Swig, you may want to include additional filters. An
 excellent collection of filters is included in `swig-extras`.
 
-To add it to your theme, add `swig-extras` as a dependency to your
-`package.json`. Then, in your `index.js`:
+To add it to your theme, add `swig` and `swig-extras` as a dependency to
+your `package.json`. Then, in your `index.js`:
 
 ```js
 // Create a local Swig instance instead of altering the globale one
