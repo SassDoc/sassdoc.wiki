@@ -98,8 +98,6 @@ all you need to do is write a simple function describing the tasks to do
 to build the theme.
 
 ```js
-'use strict';
-
 var themeleon = require('themeleon')(); // Create a theme
 
 themeleon.use('swig'); // Tell the theme to use the `swig` extension
