@@ -27,7 +27,7 @@ You can find more informations on the Promises/A+ specification
 [here](http://promises-aplus.github.io/promises-spec/), but note the
 [`q` library](https://github.com/kriskowal/q) does a great job for this.
 
-Note the [Themeleon](https://github.com/themeleon/themeleon) theming
+The [Themeleon](https://github.com/themeleon/themeleon) theming
 framework is compatible with this interface, and allows you to write
 themes without bothering with "low-level" considerations, like promises
 handling, raw `fs` calls, makeing sure the destination directory exists,
