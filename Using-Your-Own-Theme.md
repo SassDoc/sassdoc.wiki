@@ -42,7 +42,7 @@ will export this theme in it's own npm package to make it available to
 the world!
 
 *Note: you're totally not required to use Swig. It's just the only theme
-engine supported tody by Themeleon out of the box, but it's a breeze to
+engine supported today by Themeleon out of the box, but it's a breeze to
 write a Themeleon extension for your favorite template
 engine&nbsp;&ldash;&nbsp;or you can just use any node module in your
 render procedure without using a Themeleon helper.*
