@@ -34,4 +34,24 @@ Use the `-c` or `--config` option to define the path to your JSON file. If the o
 
 ```sh
 sassdoc source/ destination/ -c path/to/config.json
+sassdoc source/ destination/ --config path/to/config.json
+```
+
+## From the Node API
+
+When using the Node API instead of the CLI, it's easier to use an object from the ground up and to pass it as the 3rd argument to the `documentize` method.
+
+```js
+var config = {
+  "display": {
+    "access": ["public", "private"],
+    "alias": false,
+    "watermark": true
+  },
+
+  "package": "./package.json"
+}
+
+var sassdoc = require('sassdoc');
+sassdoc.documentize(source, dest, config);
 ```
