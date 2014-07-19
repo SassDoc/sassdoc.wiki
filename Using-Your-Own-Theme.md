@@ -6,7 +6,7 @@ projects, and publish it on npm so other people can use it too!
 
 When you set the `--theme` option of the cli interface, or the
 `config.theme` option to `foo`, SassDoc will search for
-`sassdoc-theme-foo`, then `foo`.
+a `sassdoc-theme-foo`, package, then `./foo`, and finally `foo`.
 
 This means you can pass any path compatible with the `require` function
 as a theme. The only requirement is the theme file must expose a
