@@ -2,8 +2,8 @@ SassDoc is a tool helping you building documentation for your Sass functions, mi
 
 Further reading:
 
-* [Getting Started](https://github.com/SassDoc/sassdoc/wiki/Getting-started)
-* [Documenting Your Items](https://github.com/SassDoc/sassdoc/wiki/Documenting-your-items)
-* [Customising The View](https://github.com/SassDoc/sassdoc/wiki/Customising-the-view)
-* [Using Your Own Theme](https://github.com/SassDoc/sassdoc/wiki/Using-your-own-theme)
+* [Getting Started](https://github.com/SassDoc/sassdoc/wiki/Getting-Started)
+* [Documenting Your Items](https://github.com/SassDoc/sassdoc/wiki/Documenting-Your-Items)
+* [Customising the View](https://github.com/SassDoc/sassdoc/wiki/Customising-the-View)
+* [Using Your Own Theme](https://github.com/SassDoc/sassdoc/wiki/Using-Your-Own-Theme)
 * [Frequently Asked Questions](https://github.com/SassDoc/sassdoc/wiki/Frequently-Asked-Questions)
