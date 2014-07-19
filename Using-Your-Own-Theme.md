@@ -18,7 +18,7 @@ function implementing the following interface:
  * @param {object} ctx Variables to pass to the theme.
  * @return {promise} A Promises/A+ implementation.
  */
-function render(dest, ctx) {}
+module.exports = function (dest, ctx) {};
 ```
 
 You can find more informations on the Promises/A+ specification
