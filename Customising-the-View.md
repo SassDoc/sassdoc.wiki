@@ -8,7 +8,7 @@ Independently from the theme, it is possible for you to customise the generate d
     "watermark": true
    },
 
-  "package": "../package.json"
+  "package": "./package.json"
 }
 ```
 
