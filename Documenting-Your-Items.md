@@ -203,17 +203,19 @@ Describes a parameter of the documented item.
 
 ```scss
 /**
+ * @param {type} $name
  * @param {type | othertype} $name
  * @param {type} $name - description
- * @param {type} $name (default value) - description of the parameter
+ * @param {type} $name (default value) - description
  */
 ```
 
 **Notes:**
 
 * Default value is optional.
-* Description is optional.
+* Description is optional. Hyphen before description is optional.
 * Description is parsed as markdown.
+* Multiple types must be separated by pipes (`|`).
 
 ## @requires
 
@@ -251,13 +253,38 @@ Describes the return statement of the documented item.
 
 ```scss
 /**
+ * @returns {type}
+ */
+```
+
+```scss
+/**
  * @returns {type | othertype}
  */
 ```
 
 ```scss
 /**
- * @returns {type} Description of the return statement
+ * @returns {type} description
+ */
+```
+
+**Notes:**
+
+* Description is optional. Hyphen before description is optional.
+* Description is parsed as markdown.
+* Multiple types must be separated by pipes (`|`).
+
+## @since
+
+Describes the version at which the documented item has been implemented or updated.
+
+**Example:**
+
+```scss
+/**
+ * @since version
+ * @since version description
  */
 ```
 
@@ -265,18 +292,7 @@ Describes the return statement of the documented item.
 
 * Description is optional.
 * Description is parsed as markdown.
-
-## @since
-
-Describes the version at which the documented item has been implemented.
-
-**Example:**
-
-```scss
-/**
- * @since version 4.2 (alpha release)
- */
-```
+* Multiple `@since` allowed on the same item.
 
 ## @throws (synonym: @throw, @exception)
 
