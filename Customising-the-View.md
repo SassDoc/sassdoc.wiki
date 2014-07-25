@@ -37,7 +37,7 @@ If this doesn't work for you, then you can set your own package. The package obj
 * `homepage`: URL to your project's homepage
 * `description`: description of your project
 
-## From the CLI
+### From the CLI
 
 Use the `-c` or `--config` option to define the path to your JSON file. If the option is not defined, the default configuration will be used.
 
@@ -46,7 +46,7 @@ sassdoc source/ destination/ -c path/to/config.json
 sassdoc source/ destination/ --config path/to/config.json
 ```
 
-## From the Node API
+### From the Node API
 
 When using the Node API instead of the CLI, it's easier to use an object from the ground up and to pass it as the 3rd argument to the `documentize` method.
 
