@@ -223,14 +223,23 @@ Defines if the documented item requires any other item.
 
 ```scss
 /**
- * @requires other-item
- * @requires {type} whatever
+ * @requires item
+ * @requires {type} item
+ * @requires {type} item - description
+ * @requires {type} item description
+ * @requires {type} item <link>
+ * @requires {type} item description <link>
  */
 ```
 
 **Notes:**
 
-* Default type is `function`. If the documented item requires anything else than a function, add `{type}` before the name, where type is either `function`, `mixin` or `variable`.
+* Type is optional; default type is `function`.
+* Description is optional. Hyphen before description is optional.
+* Link is optional.
+* Item name can contain `::`, `:`, `.` and/or `/` when item is from an external resource. 
+* Link is used as a link if present, else it tries to link to an inner item, else it doesn't have a link.
+* If `{type}` is `variable`, then the `$` sign before the variable name is optional. Alongside if there is a `$` sign before the item name, then the `{variable}` type is optional.
 * The other item will automatically have a key named `usedBy` containing the name of function requiring it.
 * Multiple `@requires` allowed on the same item.
 
