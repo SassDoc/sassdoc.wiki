@@ -146,6 +146,21 @@ Describes a use case for the documented item, with a given language if specified
 * Value on the same line as `@example` is the language for syntax highlighting.
 * Currently supported languages: `css`, `scss`, `markup`, `javascript`. New languages on demand.
 
+## @group
+
+Defines to which group (if any) the documented item belongs. 
+
+```scss
+/**
+ * @groupe helpers
+ */
+```
+
+**Notes**
+
+* All items without `@group` will be gathered in an "ungrouped" group.
+* Groups define the way items are displayed in SassDoc's default theme.
+
 ## @ignore
 
 Defines a line which won't be documented. 
