@@ -1,4 +1,8 @@
-Independently from the theme, it is possible for you to customise the generate documentation with a couple of variables. This configuration is usually defined with a JSON file. 
+SassDoc makes it possible for you to pass variables to the view through the `--config` option. Then this object will be merged with the one from the theme (if any). In case a key is present in both files, the one from your file will takes precedence (so you can override theme's settings).
+
+## Customising SassDoc's default theme
+
+[SassDoc's default theme](https://github.com/SassDoc/sassdoc-theme-light) has a couple of options to give you some extra power over the view. You can override or complete this configuration with a JSON file. 
 
 ```json
 {
@@ -16,10 +20,15 @@ Independently from the theme, it is possible for you to customise the generate d
 * (`Boolean`) `display.alias`: enable/disable display of alias items
 * (`Boolean`) `display.watermark`: mention to SassDoc in footer (be cool,
   leave it!)
-* (`String|Object`) `package`: path to a .json file relative to `view.json`
-  (ideally your `package.json`) or directly an object
+* (`String|Object`) `package`: path to a custom JSON file or directly an object
 
-The package object (either direct or required) should ideally contain:
+Before setting the `package` key you have to know we try to find a `package.json` file at 3 different places before giving up: 
+
+* a relative path from your current folder, 
+* a relative path from the theme folder,
+* an absolute path.
+
+If this doesn't work for you, then you can set your own package. The package object (either direct or required from a path) should ideally contain:
 
 * `title`: human name of your project
 * `name`: package name of your project (in case `title` is not defined)
