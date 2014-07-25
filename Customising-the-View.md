@@ -1,4 +1,4 @@
-SassDoc makes it possible for you to pass variables to the view through the `--config` option. Then this object will be merged with the one from the theme (if any). In case a key is present in both files, the one from your file will takes precedence (so you can override theme's settings).
+SassDoc makes it possible for you to pass variables to the view through the `--config` option. In itself, this configuration does absolutely nothing. But then it gets merged with the one from the theme (if there is one). In case a key is present in both files, the one from your file will takes precedence (so you can override theme's settings).
 
 ## Customising SassDoc's default theme
 
