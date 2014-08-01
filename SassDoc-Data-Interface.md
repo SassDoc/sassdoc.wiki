@@ -79,7 +79,7 @@ Item `other-item` will look like this:
   [...]
   "aliased" : [{
     [...]
-    "alias" : ["other-item"]
+    "alias" : ["alias-for-other-item"]
     [...]
   }]
   [...]
