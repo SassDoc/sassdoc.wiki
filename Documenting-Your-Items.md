@@ -158,7 +158,7 @@ Defines to which group (if any) the documented item belongs.
 
 **Notes**
 
-* All items without `@group` will be gathered in an "ungrouped" group.
+* All items without `@group` will be gathered in an "undefined" group.
 * Groups define the way items are displayed in SassDoc's default theme.
 
 ## @ignore
