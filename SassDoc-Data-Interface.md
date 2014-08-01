@@ -314,7 +314,7 @@ An item will look like this:
 ```js
 {
   [...]
-  "returns" : [{
+  "since" : [{
     version : "version",
     description : "description"
   }]
