@@ -1,0 +1,357 @@
+SassDoc is doing quite a lot of things under the hood. In most cases, you won't have to know anything about it but if you are willing to write your own theme, you might need to understand what's going on. Especially, you'll need to know what is being returned to the view so that you can actually write your templates.
+
+## Terminology
+
+SassDoc uses the word "item" to describe either a variable, a function or a mixin. Technically speaking, an "item" is an object composed of:
+
+* a description defined at the top of the related documentation block comment, before any annotation;
+* a context, which is a sub-object containing the item's name and its type (function, variable, mixin);
+* annotations: both those declared in the related documentation block comment, and those omitted with a default value.
+
+Note that as a matter of simplicity, all annotations are mapped to an array, even those for which having multiple values makes no sense (for instance `@access`).
+```javascript
+{
+  "description": "",
+  "context": {
+    "name": "",
+    "type": ""
+  },
+  "access": ["public"],
+  "group": ["ungrouped"]
+}
+```
+
+## Sorting
+
+SassDoc will collect all these item and sort them by `type` like this:
+```js
+{
+ "function" : [{item}, {item}],
+ "mixin" : [{item}, {item}],
+ "variable" : [{item}, {item}]
+}
+```
+
+## Annotations 
+
+## @access
+
+Will just return the string after the annotation as the access level.
+
+```scss
+/**
+ * @access private
+ */
+```
+
+An item will look like this:
+```js
+{
+  [...]
+  "access" : ["private"]
+  [...]
+}
+```
+
+## @alias
+
+Will list the alias in the `alias` key and add the alias item to the `aliased` key in the referenced item.
+
+```scss
+/**
+ * @alias other-item
+ */
+ @mixin alias-for-other-item(){ ... }
+```
+
+Item `alias-for-other-item`:
+```js
+{
+  [...]
+  "alias" : ["other-item"]
+  [...]
+}
+```
+
+Item `other-item` will look like this:
+```js
+{
+  [...]
+  "aliased" : [{
+    [...]
+    "alias" : ["other-item"]
+    [...]
+  }]
+  [...]
+}
+```
+
+
+## @author
+
+```scss
+/**
+ * @author Fabrice Weinberg
+ */
+```
+
+An item will look like this:
+```js
+{
+  [...]
+  "author" : ["Fabrice Weinberg"]
+  [...]
+}
+```
+
+## @type
+
+```scss
+/**
+ * @type bool | string
+ */
+```
+
+An item will look like this:
+```js
+{
+  [...]
+  "type" : ["bool | string"]
+  [...]
+}
+```
+
+## @deprecated
+
+```scss
+/**
+ * @deprecated No longer in use
+ */
+```
+
+An item will look like this:
+```js
+{
+  [...]
+  "deprecated" : ["No longer in use"]
+  [...]
+}
+```
+
+## @example
+
+```scss
+/**
+ * @example scss - basic usage
+ * clamp(42, $min: 13, $max: 37)
+ * // 37
+ */
+```
+
+An item will look like this:
+```js
+{
+  [...]
+  "example" : [{
+    type : "scss",
+    description : "basic usage",
+    code : "clamp(42, $min: 13, $max: 37)\n // 37"
+  }]
+  [...]
+}
+```
+
+## @group
+
+```scss
+/**
+ * @group Groupname
+ */
+```
+
+An item will look like this:
+```js
+{
+  [...]
+  "group" : ["Groupname"]
+  [...]
+}
+```
+
+## @ignore
+
+This line will be just ignored.
+
+```scss
+/**
+ * @ignore Ignore the line
+ */
+```
+
+An item will look like this:
+```js
+{
+  [...]
+  "ignore" : []
+  [...]
+}
+```
+
+## @link
+
+```scss
+/**
+ * @link http://example.com Caption
+ */
+```
+
+An item will look like this:
+```js
+{
+  [...]
+  "link" : [{
+    url : "http://example.com",
+    caption : "Caption"
+  }]
+  [...]
+}
+```
+## @param (synonyms: @arg, @argument)
+
+```scss
+/**
+ * @param {type} $name (default value) - description
+ */
+```
+
+An item will look like this:
+```js
+{
+  [...]
+  "parameters" : [{
+    type : "type",
+    name : "name",
+    default : "default value",
+    description : "description"
+  }]
+  [...]
+}
+```
+
+## @requires
+
+The required item will automatically have a key named `usedBy` containing the whole referencing item.
+
+```scss
+/**
+ * @requires {type} item - description <link>
+ */
+```
+
+An item will look like this:
+```js
+{
+  [...]
+  "requires" : [{
+    type : "type",
+    name : "item",
+    url : "<link>",
+    description : "description",
+    item : { The whole required item }
+  }]
+  [...]
+}
+```
+
+The referenced item will have a `usedBy` key that looks like:
+```js
+{
+  [...]
+  "usedBy" : [{
+    The whole referencing item 
+  }]
+  [...]
+}
+```
+
+
+
+## @returns (synonym: @return)
+
+```scss
+/**
+ * @returns {type} $name (default value) - description
+ */
+```
+
+An item will look like this:
+```js
+{
+  [...]
+  "returns" : [{
+    type : "type",
+    name : "name",
+    default : "default value",
+    description : "description"
+  }]
+  [...]
+}
+```
+
+## @since
+
+Describes the version at which the documented item has been implemented or updated.
+
+**Example:**
+
+```scss
+/**
+ * @since version description
+ */
+```
+
+An item will look like this:
+```js
+{
+  [...]
+  "returns" : [{
+    version : "version",
+    description : "description"
+  }]
+  [...]
+}
+```
+
+## @throws (synonym: @throw, @exception)
+
+```scss
+/**
+ * @throws Error related message
+ */
+```
+
+An item will look like this:
+```js
+{
+  [...]
+  "throws" : ["Error related message"]
+  [...]
+}
+```
+
+## @todo
+
+```scss
+/**
+ * @todo Task to be done
+ */
+```
+
+An item will look like this:
+```js
+{
+  [...]
+  "todo" : ["Task to be done"]
+  [...]
+}
+```
