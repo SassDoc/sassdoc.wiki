@@ -32,6 +32,10 @@ SassDoc will collect all these item and sort them by `type` like this:
 }
 ```
 
+## Count
+
+You can access to the number of documented items `data.count`.
+
 ## Annotations 
 
 ## @access
