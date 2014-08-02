@@ -180,10 +180,10 @@ An item will look like this:
   "group" : [["Groupname"]]
   [...]
 }
+```
 The outer array is for multiple `@group` annotations, the inner
 array is a list of possibly nested groups. For now you can assume
 there will be only one `@group` and no nesting.
-```
 
 ## @ignore
 
