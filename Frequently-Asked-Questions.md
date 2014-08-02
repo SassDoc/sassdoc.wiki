@@ -1,6 +1,6 @@
-### Will inline comments (`//`) either be supported?
+### Can SassDoc parse inline comments (`//`)?
 
-Nope. See [#39](https://github.com/SassDoc/sassdoc/issues/39) and [#75](https://github.com/SassDoc/sassdoc/issues/75) for more explanations.
+Nope. See [#39](https://github.com/SassDoc/sassdoc/issues/39), [#75](https://github.com/SassDoc/sassdoc/issues/75) and [#143](https://github.com/SassDoc/sassdoc/issues/143) for more explanations.
 
 ### Can SassDoc generate style guides?
 
