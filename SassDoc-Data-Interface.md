@@ -17,7 +17,7 @@ Note that as a matter of simplicity, all annotations are mapped to an array, eve
     "type": ""
   },
   "access": ["public"],
-  "group": ["ungrouped"]
+  "group": [["ungrouped"]]
 }
 ```
 
@@ -177,9 +177,12 @@ An item will look like this:
 ```js
 {
   [...]
-  "group" : ["Groupname"]
+  "group" : [["Groupname"]]
   [...]
 }
+The outer array is for multiple `@group` annotations, the inner
+array is a list of possibly nested groups. For now you can assume
+there will be only one `@group` and no nesting.
 ```
 
 ## @ignore
