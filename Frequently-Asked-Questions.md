@@ -9,4 +9,4 @@ Nope. SassDoc is meant to generate documentation, that's all.
 
 ### Can SassDoc work with LESS? Stylus? KSS?
 
-Nope. SassDoc doesn't even work with Sass files, so other preprocessors are completely out of the scope.
+Nope. SassDoc doesn't even work with `.sass` files, so other preprocessors are completely out of the scope.
