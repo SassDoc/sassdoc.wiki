@@ -13,6 +13,9 @@ SassDoc makes it possible for you to pass variables to the view through the `--c
    },
 
   "package": "./package.json"
+  "groups": {
+    "undefined": "General"
+  }
 }
 ```
 
@@ -21,6 +24,7 @@ SassDoc makes it possible for you to pass variables to the view through the `--c
 * (`Boolean`) `display.watermark`: mention to SassDoc in footer (be cool,
   leave it!)
 * (`String|Object`) `package`: path to a custom JSON file or directly an object
+* (`Object`) `groups`: keys are group slugs you defined with `@group` annotations and values are group aliases, displayed in the view
 
 Before setting the `package` key you have to know we try to find a `package.json` file at 3 different places before giving up: 
 
