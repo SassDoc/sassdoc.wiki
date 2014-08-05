@@ -12,7 +12,8 @@ SassDoc makes it possible for you to pass variables to the view through the `--c
     "watermark": true
    },
 
-  "package": "./package.json"
+  "package": "./package.json",
+
   "groups": {
     "undefined": "General"
   }
