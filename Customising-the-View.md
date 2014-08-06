@@ -16,7 +16,11 @@ SassDoc makes it possible for you to pass variables to the view through the `--c
 
   "groups": {
     "undefined": "General"
-  }
+  },
+
+  "theme": "default",
+
+  "basePath": "https://github.com/SassDoc/sassdoc"
 }
 ```
 
@@ -26,6 +30,8 @@ SassDoc makes it possible for you to pass variables to the view through the `--c
   leave it!)
 * (`String|Object`) `package`: path to a custom JSON file or directly an object
 * (`Object`) `groups`: keys are group slugs you defined with `@group` annotations and values are group aliases, displayed in the view
+* (`String`) `theme`: custom or contrib theme name.
+* (`String`) `basePath`: a path or URL to link to sources files from generated docs.
 
 Before setting the `package` key you have to know we try to find a `package.json` file at 3 different places before giving up: 
 
