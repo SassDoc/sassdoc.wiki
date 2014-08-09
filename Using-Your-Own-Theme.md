@@ -116,8 +116,11 @@ The next time you'll render the documentation, your theme function will
 be called, copying the `assets` folder in the destination directory, and
 rendering your view in `index.html`.
 
-The views are passed a couple of variables Hugo could document way
-better than me.&nbsp;:blush:
+The views are passed a couple of variables [documented here](SassDoc-Data-Interface.md).
+
+> To kick start your theme, be sure to check [SassDoc's blank theme](https://github.com/SassDoc/sassdoc-theme-blank),
+> a theme with a basic directory structure, and loads of comments to
+> help you understand how it works, and hack it to your own needs.
 
 Packaging to the World
 ----------------------
