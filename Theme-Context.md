@@ -63,7 +63,7 @@ An example view object, assuming you use some filters:
     slug: 'Title',
     helpers: 'Helpers',
     hacks: 'Dirty Hacks & Fixes',
-    undefined: 'Ungrouped',
+    'undefined': 'Ungrouped',
   },
 }
 ```
