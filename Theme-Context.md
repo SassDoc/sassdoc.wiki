@@ -1,6 +1,3 @@
-Theme Context
-=============
-
 If you want to create your own theme, you'll have to mess with the
 `ctx` object that will be passed to you.
 
