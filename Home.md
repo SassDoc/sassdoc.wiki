@@ -6,7 +6,8 @@ Further reading:
 
 * [Getting Started](Getting-Started)
 * [Documenting Your Items](Documenting-Your-Items)
-* [SassDoc Data Interface](SassDoc-Data-Interface)
 * [Customising the View](Customising-the-View)
 * [Using Your Own Theme](Using-Your-Own-Theme)
+* [Theme Context](Theme-Context)
+* [SassDoc Data Interface](SassDoc-Data-Interface)
 * [Frequently Asked Questions](Frequently-Asked-Questions)
