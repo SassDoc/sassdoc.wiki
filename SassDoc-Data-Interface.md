@@ -36,7 +36,7 @@ SassDoc will collect all these item and sort them by `type` like this:
 
 You can access to the number of documented items `data.count`.
 
-## Annotations 
+## Annotations
 
 ## @access
 
@@ -275,7 +275,7 @@ The referenced item will have a `usedBy` key that looks like:
 {
   [...]
   "usedBy" : [{
-    The whole referencing item 
+    The whole referencing item
   }]
   [...]
 }
