@@ -362,3 +362,20 @@ An item will look like this:
   [...]
 }
 ```
+
+## @output
+
+```scss
+/**
+ * @output Description of output styles
+ */
+```
+
+An item will look like this:
+```js
+{
+  [...]
+  "output" : ["Description of output styles"]
+  [...]
+}
+```
