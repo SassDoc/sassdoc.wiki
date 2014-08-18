@@ -328,3 +328,21 @@ Defines any task to do regarding the documented item.
 
 * Description is parsed as markdown.
 * Multiple `@todo` allowed on the same item.
+
+
+## @output
+
+An equivalent to `@return` for mixins, provide a description of what's being printed by the mixin.
+
+**Example:**
+
+```scss
+/**
+ * @output Description
+ */
+```
+
+**Notes:**
+
+* Hyphen before description is optional.
+* Description is parsed as markdown.
