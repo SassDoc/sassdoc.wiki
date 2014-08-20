@@ -380,3 +380,27 @@ An item will look like this:
   [...]
 }
 ```
+
+## @prop (since 1.5.0)
+```sass
+/**
+ * @prop {Function} base.default (default) - description
+ */
+```
+
+```js
+{
+  [...]
+  "prop" : [{
+     type : 'Function',
+     path : 'base.default',
+     default : 'default',
+     description : 'description'
+   }]
+  [...]
+}
+```
+
+```js
+
+``` 
