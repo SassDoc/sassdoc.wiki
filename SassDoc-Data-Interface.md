@@ -149,7 +149,7 @@ An item will look like this:
 }
 ```
 
-## @group
+## @group (since 1.2.0)
 
 ```scss
 /**
