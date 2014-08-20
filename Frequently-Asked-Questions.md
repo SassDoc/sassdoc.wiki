@@ -6,6 +6,11 @@ Nope. See [#39](https://github.com/SassDoc/sassdoc/issues/39), [#75](https://git
 
 Nope. SassDoc is meant to generate documentation, that's all.
 
+### Does SassDoc support CSS classes and IDs ?
+
+There is currently not support for classes and IDs.   
+Placeholders are supported from version 1.4.0
+
 
 ### Can SassDoc work with LESS? Stylus? KSS?
 
