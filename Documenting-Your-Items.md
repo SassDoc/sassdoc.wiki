@@ -178,7 +178,7 @@ Defines a line which won't be documented.
 
 * Multiple `@ignore` allowed on the same item.
 
-## @link
+## @link (synonym: @source)
 
 Describes a link. 
 
