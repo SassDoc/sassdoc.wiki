@@ -109,23 +109,6 @@ An item will look like this:
 }
 ```
 
-## @type
-
-```scss
-/**
- * @type bool | string
- */
-```
-
-An item will look like this:
-```js
-{
-  [...]
-  "type" : ["bool | string"]
-  [...]
-}
-```
-
 ## @deprecated
 
 ```scss
@@ -224,6 +207,24 @@ An item will look like this:
   [...]
 }
 ```
+
+## @output (since 1.3.0)
+
+```scss
+/**
+ * @output Description of output styles
+ */
+```
+
+An item will look like this:
+```js
+{
+  [...]
+  "output" : ["Description of output styles"]
+  [...]
+}
+```
+
 ## @param (synonyms: @arg, @argument)
 
 ```scss
@@ -242,6 +243,27 @@ An item will look like this:
     default : "default value",
     description : "description"
   }]
+  [...]
+}
+```
+
+## @prop (since 1.5.0)
+
+```sass
+/**
+ * @prop {Function} base.default (default) - description
+ */
+```
+
+```js
+{
+  [...]
+  "prop" : [{
+     type : 'Function',
+     path : 'base.default',
+     default : 'default',
+     description : 'description'
+   }]
   [...]
 }
 ```
@@ -281,8 +303,6 @@ The referenced item will have a `usedBy` key that looks like:
   [...]
 }
 ```
-
-
 
 ## @returns (synonym: @return)
 
@@ -363,12 +383,11 @@ An item will look like this:
   [...]
 }
 ```
-
-## @output
+## @type
 
 ```scss
 /**
- * @output Description of output styles
+ * @type bool | string
  */
 ```
 
@@ -376,31 +395,7 @@ An item will look like this:
 ```js
 {
   [...]
-  "output" : ["Description of output styles"]
+  "type" : ["bool | string"]
   [...]
 }
 ```
-
-## @prop (since 1.5.0)
-```sass
-/**
- * @prop {Function} base.default (default) - description
- */
-```
-
-```js
-{
-  [...]
-  "prop" : [{
-     type : 'Function',
-     path : 'base.default',
-     default : 'default',
-     description : 'description'
-   }]
-  [...]
-}
-```
-
-```js
-
-``` 
