@@ -75,29 +75,6 @@ Describes the author of the documented item.
 
 * Multiple `@author` allowed on the same item.
 
-## @type
-
-Describes the type of a variable.
-
-**Example:**
-
-```scss
-/**
- * @type Bool
- */
-```
-
-```scss
-/**
- * @type Bool | String
- */
-```
-
-**Notes:**
-
-* Has no effect on functions and mixins.
-* Multiple types are separated with pipes (`|`).
-
 ## @deprecated
 
 Defines if the documented item is deprecated.
@@ -123,7 +100,7 @@ Defines if the documented item is deprecated.
 
 ## @example
 
-Describes a use case for the documented item, with a given language if specified.
+Describes a use case for the documented item, with a given language and description if specified.
 
 **Example:**
 
@@ -136,6 +113,8 @@ Describes a use case for the documented item, with a given language if specified
  * @example scss
  * clamp(42, $min: 13, $max: 37)
  * // 37
+ *
+ * @example scss - description
  */
 ```
 
@@ -143,7 +122,9 @@ Describes a use case for the documented item, with a given language if specified
 
 * Multiple `@example` allowed on the same item.
 * Lines starting with '@' need to be indented to work correctly.
-* Value on the same line as `@example` is the language for syntax highlighting.
+* First word on the same line as `@example` is the language for syntax highlighting.
+* Everything but the first word on the same line as `@example` is the description.
+* Hyphen before description is optional.
 * Currently supported languages: `css`, `scss`, `markup`, `javascript`. New languages on demand.
 
 ## @group
@@ -196,6 +177,24 @@ Describes a link.
 * Caption is optional.
 * Multiple `@link` allowed on the same item.
 
+## @output
+
+An equivalent to `@return` for mixins. Provide a description of what's being printed by the mixin.
+
+**Example:**
+
+```scss
+/**
+ * @output Description
+ */
+```
+
+**Notes:**
+
+* Hyphen before description is optional.
+* Description is parsed as markdown.
+* Has no effect on functions, variables and placeholders.
+
 ## @param (synonyms: @arg, @argument)
 
 Describes a parameter of the documented item.
@@ -217,6 +216,7 @@ Describes a parameter of the documented item.
 * Description is optional. Hyphen before description is optional.
 * Description is parsed as markdown.
 * Multiple types must be separated by pipes (`|`).
+* Has no effect on variables and placeholders.
 
 ## @requires
 
@@ -243,6 +243,7 @@ Defines if the documented item requires any other item.
 * Item name can contain `::`, `:`, `.` and/or `/` when item is from an external resource. 
 * Link is used as a link if present, else it tries to link to an inner item, else it doesn't have a link.
 * If `{type}` is `variable`, then the `$` sign before the variable name is optional. Alongside if there is a `$` sign before the item name, then the `{variable}` type is optional.
+* If `{type}` is `placeholder`, then the `%` sign before the placeholder name is optional. Alongside if there is a `%` sign before the item name, then the `{placeholder}` type is optional.
 * The other item will automatically have a key named `usedBy` containing the name of function requiring it.
 * Multiple `@requires` allowed on the same item.
 
@@ -328,21 +329,25 @@ Defines any task to do regarding the documented item.
 
 * Description is parsed as markdown.
 * Multiple `@todo` allowed on the same item.
+## @type
 
-
-## @output
-
-An equivalent to `@return` for mixins, provide a description of what's being printed by the mixin.
+Describes the type of a variable.
 
 **Example:**
 
 ```scss
 /**
- * @output Description
+ * @type Bool
+ */
+```
+
+```scss
+/**
+ * @type Bool | String
  */
 ```
 
 **Notes:**
 
-* Hyphen before description is optional.
-* Description is parsed as markdown.
+* Has no effect on functions, mixins and placeholders.
+* Multiple types are separated with pipes (`|`).
