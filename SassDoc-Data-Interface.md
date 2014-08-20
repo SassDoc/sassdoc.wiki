@@ -188,7 +188,7 @@ An item will look like this:
 }
 ```
 
-## @link
+## @link (synonym: @source)
 
 ```scss
 /**
