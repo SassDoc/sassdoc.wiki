@@ -5,7 +5,7 @@ SassDoc is doing quite a lot of things under the hood. In most cases, you won't 
 SassDoc uses the word "item" to describe either a variable, a function or a mixin. Technically speaking, an "item" is an object composed of:
 
 * a description defined at the top of the related documentation block comment, before any annotation;
-* a context, which is a sub-object containing the item's name, its type (function, variable, mixin), and the item's inner code (inside the declaration braces);
+* a context, which is a sub-object containing the item's name, its type (function, variable, mixin, placeholder), and the item's inner code (inside the declaration braces / variable content);
 * annotations: both those declared in the related documentation block comment, and those omitted with a default value.
 
 Note that as a matter of simplicity, all annotations are mapped to an array, even those for which having multiple values makes no sense (for instance `@access`).
@@ -29,6 +29,7 @@ SassDoc will collect all these item and sort them by `type` like this:
 {
  "function" : [{item}, {item}],
  "mixin" : [{item}, {item}],
+ "placeholder" : [{item}, {item}],
  "variable" : [{item}, {item}]
 }
 ```
