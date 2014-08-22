@@ -18,7 +18,7 @@ Note that as a matter of simplicity, all annotations are mapped to an array, eve
     "code": ""
   },
   "access": ["public"],
-  "group": [["ungrouped"]]
+  "group": [["undefined"]]
 }
 ```
 
