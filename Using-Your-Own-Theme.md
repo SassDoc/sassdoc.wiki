@@ -42,7 +42,7 @@ will export this theme in it's own npm package to make it available to
 the world!
 
 *Note: you're totally not required to use Swig. 
-A Jade and Mustache plugins for Themeleon are also available, furthermore it's a breeze to
+A Jade, Mustache and Nunjucks plugins for Themeleon are also available, furthermore it's a breeze to
 write a Themeleon extension for your favorite template
 engine&nbsp;&mdash;&nbsp;or you can just use any node module in your
 render procedure without using a Themeleon helper.*
