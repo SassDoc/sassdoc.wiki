@@ -2,7 +2,7 @@ SassDoc makes it possible for you to pass variables to the view through the `--c
 
 ## Customising SassDoc's default theme
 
-[SassDoc's default theme](https://github.com/SassDoc/sassdoc-theme-light) has a couple of options to give you some extra power over the view. You can override or complete this configuration with a JSON file. 
+[SassDoc's default theme](https://github.com/SassDoc/sassdoc-theme-light) has a couple of options to give you some extra power over the view. You can override or complete this configuration with a JSON file (YAML is also supported since 1.6). Here's a JSON example:
 
 ```json
 {
@@ -22,6 +22,23 @@ SassDoc makes it possible for you to pass variables to the view through the `--c
 
   "basePath": "https://github.com/SassDoc/sassdoc"
 }
+```
+
+And the same configuration in YAML:
+
+```yaml
+display
+    access: [public, private]
+    alias: false
+    watermark: true
+
+package: ./package.json
+
+groups:
+    undefined: General
+
+theme: default
+basePath: https://github.com/SassDoc/sassdoc
 ```
 
 * (`Array`) `display.access`: access levels that should be displayed
@@ -50,11 +67,11 @@ If this doesn't work for you, then you can set your own package. The package obj
 
 ### From the CLI
 
-Use the `-c` or `--config` option to define the path to your JSON file. If the option is not defined, the default configuration will be used.
+Use the `-c` or `--config` option to define the path to your configuration file. If the option is not defined, SassDoc will try in this order: `view.json`, `view.yaml`, `view.yml` in the current directory. If nothing is found, the theme's default configuration will be used.
 
 ```sh
-sassdoc source/ destination/ -c path/to/config.json
-sassdoc source/ destination/ --config path/to/config.json
+sassdoc source/ destination/ -c path/to/config.json # Short option and JSON file
+sassdoc source/ destination/ --config path/to/config.yaml # Long option and YAML file
 ```
 
 ### From the Node API
