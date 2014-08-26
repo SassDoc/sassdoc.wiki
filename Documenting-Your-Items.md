@@ -127,7 +127,7 @@ Describes a use case for the documented item, with a given language and descript
 * Hyphen before description is optional.
 * Currently supported languages: `css`, `scss`, `markup`, `javascript`. New languages on demand.
 
-## @group
+## @group (since 1.2.0)
 
 Defines to which group (if any) the documented item belongs. 
 
@@ -217,6 +217,24 @@ Describes a parameter of the documented item.
 * Description is parsed as markdown.
 * Multiple types must be separated by pipes (`|`).
 * Has no effect on variables and placeholders.
+
+
+## @prop (since 1.5.0)
+
+Document maps properties, use the dot notation to signify nesting.
+
+**Example:**
+
+```scss
+/**
+ * @prop {Type} base.default (default) - description
+ */
+```
+**Notes:**
+
+* Description is parsed as markdown.
+* If `{Type}` is omitted, it will default to `Map`.
+
 
 ## @requires
 
