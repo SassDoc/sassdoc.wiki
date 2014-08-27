@@ -126,6 +126,7 @@ Describes a use case for the documented item, with a given language and descript
 * Everything but the first word on the same line as `@example` is the description.
 * Hyphen before description is optional.
 * Currently supported languages: `css`, `scss`, `markup`, `javascript`. New languages on demand.
+* Description is parsed as markdown.
 
 ## @group (since 1.2.0)
 
