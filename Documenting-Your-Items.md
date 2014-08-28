@@ -19,7 +19,7 @@ Describes the documented item.
 
 **Notes:**
 
-* Parsed as markdown.
+* Parsed as Markdown.*
 * Comes on top of a comment, before any annotation. 
 
 ## @access
@@ -73,6 +73,7 @@ Describes the author of the documented item.
 
 **Notes:**
 
+* Parsed as Markdown.*
 * Multiple `@author` allowed on the same item.
 
 ## @deprecated
@@ -96,7 +97,7 @@ Defines if the documented item is deprecated.
 **Notes:**
 
 * Message is optional.
-* Message is parsed as markdown.
+* Parsed as Markdown.*
 
 ## @example
 
@@ -126,7 +127,7 @@ Describes a use case for the documented item, with a given language and descript
 * Everything but the first word on the same line as `@example` is the description.
 * Hyphen before description is optional.
 * Currently supported languages: `css`, `scss`, `markup`, `javascript`. New languages on demand.
-* Description is parsed as markdown.
+* Description is parsed as Markdown.*
 
 ## @group (since 1.2.0)
 
@@ -193,7 +194,7 @@ An equivalent to `@return` for mixins. Provide a description of what's being pri
 **Notes:**
 
 * Hyphen before description is optional.
-* Description is parsed as markdown.
+* Description is parsed as Markdown.*
 * Has no effect on functions, variables and placeholders.
 
 ## @param (synonyms: @arg, @argument)
@@ -215,7 +216,7 @@ Describes a parameter of the documented item.
 
 * Default value is optional.
 * Description is optional. Hyphen before description is optional.
-* Description is parsed as markdown.
+* Description is parsed as Markdown.*
 * Multiple types must be separated by pipes (`|`).
 * Has no effect on variables and placeholders.
 
@@ -233,7 +234,7 @@ Document maps properties, use the dot notation to signify nesting.
 ```
 **Notes:**
 
-* Description is parsed as markdown.
+* Description is parsed as Markdown.*
 * If `{Type}` is omitted, it will default to `Map`.
 
 
@@ -258,6 +259,7 @@ Defines if the documented item requires any other item.
 
 * Type is optional; default type is `function`.
 * Description is optional. Hyphen before description is optional.
+* Description is parsed as Markdown.*
 * Link is optional.
 * Item name can contain `::`, `:`, `.` and/or `/` when item is from an external resource. 
 * Link is used as a link if present, else it tries to link to an inner item, else it doesn't have a link.
@@ -293,7 +295,7 @@ Describes the return statement of the documented item.
 **Notes:**
 
 * Description is optional. Hyphen before description is optional.
-* Description is parsed as markdown.
+* Description is parsed as Markdown.*
 * Multiple types must be separated by pipes (`|`).
 
 ## @since
@@ -312,7 +314,7 @@ Describes the version at which the documented item has been implemented or updat
 **Notes:**
 
 * Description is optional.
-* Description is parsed as markdown.
+* Description is parsed as Markdown.*
 * Multiple `@since` allowed on the same item.
 
 ## @throws (synonym: @throw, @exception)
@@ -329,7 +331,7 @@ Describes the error thrown by the documented item.
 
 **Notes:**
 
-* Description is parsed as markdown.
+* Description is parsed as Markdown.*
 * Multiple `@throws` allowed on the same item.
 
 ## @todo
@@ -346,7 +348,7 @@ Defines any task to do regarding the documented item.
 
 **Notes:**
 
-* Description is parsed as markdown.
+* Description is parsed as Markdown.*
 * Multiple `@todo` allowed on the same item.
 ## @type
 
@@ -370,3 +372,7 @@ Describes the type of a variable.
 
 * Has no effect on functions, mixins and placeholders.
 * Multiple types are separated with pipes (`|`).
+
+---
+
+\* The Markdown parsing is effective in compliant themes, usually by using the Markdown filter from [sassdoc-filter](https://github.com/sassdoc/sassdoc-filter).
