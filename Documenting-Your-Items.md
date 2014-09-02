@@ -1,5 +1,26 @@
 Here is how you should be documenting your items.
 
+## Table of contents
+
+* [Name](#name)
+* [Description](#description)
+* [@access](#access)
+* [@alias](#alias)
+* [@author](#author)
+* [@deprecated](#deprecated)
+* [@example](#example)
+* [@group](#group-since-120)
+* [@ignore](#ignore)
+* [@link](#link-synonym-source)
+* [@output](#output)
+* [@param](#param-synonyms-arg-argument)
+* [@prop](#prop-since-150)
+* [@requires](#requires)
+* [@returns](#returns-synonym-return)
+* [@since](#since)
+* [@throws](#throws-synonym-throw-exception)
+* [@todo](#todo)
+
 ## Name
 
 Name of the documented item is self parsed, hence `@name` doesn't exist.
