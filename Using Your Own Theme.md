@@ -33,6 +33,16 @@ themes without bothering with "low-level" considerations, like promises
 handling, raw `fs` calls, making sure the destination directory exists,
 etc.
 
+Theme generator
+---------------
+
+We've built a [Yeoman generator](https://github.com/SassDoc/generator-sassdoc-theme)
+to assist in scaffolding a new theme.  
+You will be given the possibility to customize the theme to your needs based on prompts.  
+It will output all the boilerplate files for you in one command.   
+Furthermore the generated code is loaded with inline documentation.
+
+
 Building the Theme
 ------------------
 
