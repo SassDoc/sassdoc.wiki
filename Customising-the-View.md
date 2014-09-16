@@ -44,7 +44,7 @@ basePath: https://github.com/SassDoc/sassdoc
 ```
 
 | Type | Name | Description |
-|:----:|:----:|:-----------:|
+|:-----|:-----|:------------|
 | `Array` | `display.access` | access levels that should be displayed |
 | `Boolean` | `display.alias` | enable/disable display of alias items |
 | `Boolean` | `display.watermark` | mention to SassDoc in footer (be cool, leave it!) |
