@@ -10,7 +10,7 @@ SassDoc makes it possible for you to pass variables to the view through the `--c
     "access": ["public", "private"],
     "alias": false,
     "watermark": true
-   },
+  },
 
   "package": "./package.json",
 
