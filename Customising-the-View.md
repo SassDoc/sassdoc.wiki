@@ -2,7 +2,9 @@ SassDoc makes it possible for you to pass variables to the view through the `--c
 
 ## Customising SassDoc's default theme
 
-[SassDoc's default theme](https://github.com/SassDoc/sassdoc-theme-light) has a couple of options to give you some extra power over the view. You can override or complete this configuration with a JSON or YAML file. Here's a JSON example:
+[SassDoc's default theme](https://github.com/SassDoc/sassdoc-theme-light) has a couple of options to give you some extra power over the view. You can override or complete this configuration with a JSON or YAML file. 
+
+Here's a JSON example:
 
 ```json
 {
