@@ -48,7 +48,7 @@ basePath: https://github.com/SassDoc/sassdoc
 | `Array` | `display.access` | access levels that should be displayed |
 | `Boolean` | `display.alias` | enable/disable display of alias items |
 | `Boolean` | `display.watermark` | mention to SassDoc in footer (be cool, leave it!) |
-| `String/Object` | `package` | path to a custom JSON file or directly an object |
+| `String`/`Object` | `package` | path to a custom JSON file or directly an object |
 | `Object` | `groups` | keys are group slugs you defined with `@group` annotations and values are group aliases, displayed in the view |
 | `String` | `theme` | custom or contrib theme name |
 | `String` | `basePath` | a path or URL to link to sources files from generated docs |
