@@ -4,7 +4,7 @@ Nope. See [#39](https://github.com/SassDoc/sassdoc/issues/39), [#75](https://git
 
 ### Does SassDoc work with `.sass` files?
 
-Nope. Although that might be doable in the future.
+Yes. You have to use the `--sass-convert` option. However note that Sass v3.4.4 is required for this to work. Basically SassDoc first converts your Sass folder in SCSS at a temporary location, then run over this SCSS code base to generate documentation, only to delete the temporary folder once done.
 
 ### Can SassDoc generate style guides?
 
