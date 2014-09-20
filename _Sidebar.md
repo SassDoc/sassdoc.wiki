@@ -1,6 +1,7 @@
 * [Home](.)
 * [Getting Started](https://github.com/SassDoc/sassdoc/wiki/Getting-Started)
 * [Documenting Your Items](https://github.com/SassDoc/sassdoc/wiki/Documenting-Your-Items)
+* [File-level annotations](https://github.com/SassDoc/sassdoc/wiki/File-level-annotations)
 * [Customising the View](https://github.com/SassDoc/sassdoc/wiki/Customising-the-View)
 * [Using Your Own Theme](https://github.com/SassDoc/sassdoc/wiki/Using-Your-Own-Theme)
 * [Theme Context](https://github.com/SassDoc/sassdoc/wiki/Theme-Context)
