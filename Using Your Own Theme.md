@@ -33,6 +33,8 @@ themes without bothering with "low-level" considerations, like promises
 handling, raw `fs` calls, making sure the destination directory exists,
 etc.
 
+*Note: since SassDoc 1.8, you can also add your own annotations by exporting an `annotations` array. See more on [Extending SassDoc](Extending-SassDoc).*
+
 Theme generator
 ---------------
 
