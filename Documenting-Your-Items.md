@@ -1,4 +1,4 @@
-Here is how you should be documenting your items.
+*Note: remember that you can define annotations at a file level rather than on specific items, which can happen to be very useful when all items from a file share some traits (author, group, and so on...). To do so, please refer to [the according entry](https://github.com/SassDoc/sassdoc/wiki/File-level-annotations) from the wiki.*
 
 ## Table of contents
 
