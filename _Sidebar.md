@@ -12,7 +12,7 @@
 * [Using Your Own Theme](https://github.com/SassDoc/sassdoc/wiki/Using-Your-Own-Theme)
 * [Theme Context](https://github.com/SassDoc/sassdoc/wiki/Theme-Context)
 * [Extending SassDoc](https://github.com/SassDoc/sassdoc/wiki/Extending-SassDoc)
-* [SassDoc Data Interface](https://github.com/SassDoc/sassdoc/wiki/SassDoc-Data-Interface)
+* [Data Interface](https://github.com/SassDoc/sassdoc/wiki/SassDoc-Data-Interface)
 
 ## Extra
 
