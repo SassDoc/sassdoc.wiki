@@ -1,6 +1,6 @@
 Getting started with SassDoc is really easy.
 
-1 - Install `sassdoc`.
+1 - Install SassDoc.
 
 ```sh
 npm install sassdoc -g
