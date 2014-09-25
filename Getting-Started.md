@@ -6,7 +6,7 @@ Getting started with SassDoc is really easy.
 npm install sassdoc -g
 ```
 
-2 - Document your items as specified in the [wiki](https://github.com/SassDoc/sassdoc/wiki/Documenting-your-items).
+2 - Document your items as specified in the [wiki](https://github.com/SassDoc/sassdoc/wiki/Documenting-your-items). The syntax is pretty close to JSDoc although we took some liberty with it.
 
 3 - Run SassDoc from the CLI (with [extra options](https://github.com/SassDoc/sassdoc#command-line) if you want).
 
