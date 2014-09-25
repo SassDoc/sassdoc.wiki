@@ -16,6 +16,6 @@ sassdoc path/to/source/folder path/to/dest/folder
 
 **Beware!** Destination folder gets wiped. Make sure it does not contain any important file.  
 
-4 - Open the `index.html` file generated at `path/to/destination/folder/index.html`. It should contain your documentation!
+4 - Open the `index.html` file generated at `path/to/dest/folder/index.html`. It should contain your documentation!
 
 5 - What about [customising the view](https://github.com/SassDoc/sassdoc/wiki/Customising-the-View) a little bit?
