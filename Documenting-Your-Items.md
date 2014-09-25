@@ -17,6 +17,7 @@
 * [@prop](#prop)
 * [@requires (@require)](#requires)
 * [@returns (@return)](#returns-synonym-return)
+* [@see](#see)
 * [@since](#since)
 * [@throws (@throw, @exception)](#throws-synonym-throw-exception)
 * [@todo](#todo)
@@ -318,6 +319,27 @@ Describes the return statement of the documented item.
 * Description is optional. Hyphen before description is optional.
 * Description is parsed as Markdown.*
 * Multiple types must be separated by pipes (`|`).
+
+## @see
+
+Describes an item that is somehow related to the documented item. To describe a dependency, authors should use `@requires` instead.
+
+**Example:**
+
+```scss
+/**
+ * @see other-item
+ * @see {mixin} other-item
+ * @see $other-item
+ * @see %other-item
+ */
+```
+
+**Notes:**
+
+* Type is optional; default type is `function`.
+* If `{type}` is `variable`, then the `$` sign before the variable name is optional. Alongside if there is a `$` sign before the item name, then the `{variable}` type is optional.
+* If `{type}` is `placeholder`, then the `%` sign before the placeholder name is optional. Alongside if there is a `%` sign before the item name, then the `{placeholder}` type is optional.
 
 ## @since
 
