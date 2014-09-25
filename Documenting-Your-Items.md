@@ -133,10 +133,11 @@ Describes a use case for the documented item, with a given language and descript
  * 4 / 2 = 2
  *
  * @example scss
+ * // This is some SCSS code
+ *
+ * @example scss - Clamp function
  * clamp(42, $min: 13, $max: 37)
  * // 37
- *
- * @example scss - description
  */
 ```
 
@@ -145,9 +146,9 @@ Describes a use case for the documented item, with a given language and descript
 * Multiple `@example` allowed on the same item.
 * Lines starting with '@' need to be indented to work correctly.
 * First word on the same line as `@example` is the language for syntax highlighting.
+* Currently supported languages: `css`, `scss`, `markup`, `javascript`. New languages on demand.
 * Everything but the first word on the same line as `@example` is the description.
 * Hyphen before description is optional.
-* Currently supported languages: `css`, `scss`, `markup`, `javascript`. New languages on demand.
 * Description is parsed as Markdown.*
 
 ## @group
@@ -214,9 +215,8 @@ An equivalent to `@return` for mixins. Provide a description of what's being pri
 
 **Notes:**
 
-* Hyphen before description is optional.
 * Description is parsed as Markdown.*
-* Has no effect on functions, variables and placeholders.
+* Has no effect on functions, variables and placeholders in SassDoc default theme.
 
 ## @param (synonyms: @arg, @argument)
 
@@ -239,7 +239,7 @@ Describes a parameter of the documented item.
 * Description is optional. Hyphen before description is optional.
 * Description is parsed as Markdown.*
 * Multiple types must be separated by pipes (`|`).
-* Has no effect on variables and placeholders.
+* Has no effect on variables and placeholders in SassDoc default theme.
 
 
 ## @prop
@@ -256,7 +256,7 @@ Document maps properties, use the dot notation to signify nesting.
 **Notes:**
 
 * Description is parsed as Markdown.*
-* If `{Type}` is omitted, it will default to `Map`.
+* If `{Type}` is omitted, it will default to `Map` to make it more convenient for nested maps.
 
 
 ## @requires
@@ -334,7 +334,7 @@ Describes the version at which the documented item has been implemented or updat
 
 **Notes:**
 
-* Description is optional.
+* Description is optional. Hyphen before description is optional.
 * Description is parsed as Markdown.*
 * Multiple `@since` allowed on the same item.
 
@@ -391,7 +391,7 @@ Describes the type of a variable.
 
 **Notes:**
 
-* Has no effect on functions, mixins and placeholders.
+* Has no effect on functions, mixins and placeholders in SassDoc default theme.
 * Multiple types are separated with pipes (`|`).
 
 ---
