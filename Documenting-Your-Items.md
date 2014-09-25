@@ -9,16 +9,16 @@
 * [@author](#author)
 * [@deprecated](#deprecated)
 * [@example](#example)
-* [@group](#group-since-120)
+* [@group](#group)
 * [@ignore](#ignore)
-* [@link](#link-synonym-source)
+* [@link (@source)](#link-synonym-source)
 * [@output](#output)
-* [@param](#param-synonyms-arg-argument)
-* [@prop](#prop-since-150)
-* [@requires](#requires)
-* [@returns](#returns-synonym-return)
+* [@param (@arg, @argument)](#param-synonyms-arg-argument)
+* [@prop](#prop)
+* [@requires (@require)](#requires)
+* [@returns (@return)](#returns-synonym-return)
 * [@since](#since)
-* [@throws](#throws-synonym-throw-exception)
+* [@throws (@throw, @exception)](#throws-synonym-throw-exception)
 * [@todo](#todo)
 
 ## Name
@@ -150,7 +150,7 @@ Describes a use case for the documented item, with a given language and descript
 * Currently supported languages: `css`, `scss`, `markup`, `javascript`. New languages on demand.
 * Description is parsed as Markdown.*
 
-## @group (since 1.2.0)
+## @group
 
 Defines to which group (if any) the documented item belongs. 
 
@@ -242,7 +242,7 @@ Describes a parameter of the documented item.
 * Has no effect on variables and placeholders.
 
 
-## @prop (since 1.5.0)
+## @prop
 
 Document maps properties, use the dot notation to signify nesting.
 
