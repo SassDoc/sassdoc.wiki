@@ -1,5 +1,5 @@
 SassDoc is a tool helping you building documentation for your Sass
-functions, mixins and variables. Basically SassDoc is to Sass what
+functions, mixins, variables and placeholders. Basically SassDoc is to Sass what
 JSDoc is to JavaScript.
 
 ## Getting started
