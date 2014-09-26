@@ -150,12 +150,17 @@ dependencies:
 {
   "name": "sassdoc-theme-doge",
   "version": "1.3.37",
+  "keywords": [
+    "sassdoc-theme"
+  ],
   "dependencies": {
     "themeleon": "0.*",
     "themeleon-swig": "0.*"
   }
 }
 ```
+It's a good convention to use the `sassdoc-theme` keyword in you `package.json`
+which makes finding and listing SassDoc themes published on `npm` easier.
 
 Then, run `npm publish` and you're done!
 
