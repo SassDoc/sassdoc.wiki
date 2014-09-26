@@ -393,6 +393,7 @@ Defines any task to do regarding the documented item.
 
 * Description is parsed as Markdown.*
 * Multiple `@todo` allowed on the same item.
+
 ## @type
 
 Describes the type of a variable.
