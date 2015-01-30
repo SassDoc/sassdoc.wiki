@@ -1,1 +1,1 @@
-Welcome to the sassdoc wiki!
+The wiki has moved. See <http://sassdoc.com/>.
